@@ -125,22 +125,22 @@
    "tp3": 47203.0,
    "level_kind": "ROUND",
    "grade": "A",
-   "cur_sl": 50408.0,
-   "realized_r": 0.0,
-   "outcome": "OPEN",
-   "closed_ts": null
+   "cur_sl": 49000,
+   "realized_r": 1.0,
+   "outcome": "TP3",
+   "closed_ts": "2026-12-05T01:04:42.702246+00:00"
   }
  ],
  "levels_cache": {
   "BTCUSDT": [
-   "SESSION_LOW 49,369",
-   "ROUND 50,000",
-   "SESSION_LOW 50,100"
+   "ROUND 44,000",
+   "SESSION_LOW 43,742",
+   "ROUND 43,000"
   ],
   "XAUUSD": [
-   "EQL 3,782.0",
-   "EQH 3,788.8",
-   "SESSION_HIGH 3,778.7"
+   "ROUND 3,820.0",
+   "SESSION_HIGH 3,814.0",
+   "ROUND 3,830.0"
   ],
   "XAGUSD": [
    "EQL 44.14",
@@ -200,7 +200,7 @@
  },
  "paper": {
   "start": 10000.0,
-  "equity": 10230.6,
+  "equity": 10332.91,
   "risk_pct": 1.0,
   "positions": {
    "SOLUSDT": {
@@ -232,21 +232,6 @@
     "risk_usd": 102.0,
     "grade": "A",
     "display": "XRP/USDT"
-   },
-   "BTCUSDT": {
-    "ts": "2026-12-04T18:18:55.489241+00:00",
-    "side": "SELL",
-    "entry": 49794.0,
-    "sl": 50408.0,
-    "tp1": 49000,
-    "tp2": 48000,
-    "tp3": 47203.0,
-    "cur_sl": 50408.0,
-    "realized_r": 0.0,
-    "outcome": "OPEN",
-    "risk_usd": 102.31,
-    "grade": "A",
-    "display": "BTC/USDT"
    }
   },
   "equity_curve": [
@@ -261,6 +246,10 @@
    [
     "2026-12-01T02:48:57.208389+00:00",
     10230.6
+   ],
+   [
+    "2026-12-05T01:04:42.702281+00:00",
+    10332.91
    ]
   ],
   "closed": [
@@ -296,6 +285,17 @@
     "r": 0.3,
     "pnl_usd": 30.6,
     "equity": 10230.6
+   },
+   {
+    "closed_ts": "2026-12-05T01:04:42.702275+00:00",
+    "asset": "BTCUSDT",
+    "display": "BTC/USDT",
+    "side": "SELL",
+    "grade": "A",
+    "outcome": "TP3",
+    "r": 1.0,
+    "pnl_usd": 102.31,
+    "equity": 10332.91
    }
   ]
  },
@@ -439,7 +439,9 @@
   "XAUUSD|BUY|3655.90|202612040800": "2026-12-04T09:32:14.609823+00:00",
   "XAUUSD|SELL|3655.90|202612040745": "2026-12-04T09:32:15.294925+00:00",
   "XAUUSD|BUY|3775.95|202612041645": "2026-12-04T18:18:56.235067+00:00",
-  "XAUUSD|BUY|3778.70|202612041645": "2026-12-04T18:18:57.093115+00:00"
+  "XAUUSD|BUY|3778.70|202612041645": "2026-12-04T18:18:57.093115+00:00",
+  "XAUUSD|BUY|3810.00|202612042130": "2026-12-05T01:04:42.205525+00:00",
+  "XAUUSD|BUY|3814.00|202612042130": "2026-12-05T01:04:42.702190+00:00"
  },
  "missed": [
   {
@@ -925,22 +927,6 @@
  ],
  "watch_log": [
   {
-   "ts": "2026-11-30T02:44:58.120737+00:00",
-   "display": "เงิน (XAGUSD)",
-   "side": "BUY",
-   "level_kind": "FVG_BULL",
-   "price": 44.20249938964844,
-   "fail": "วอลลุ่มยังไม่หนักพอ (รอแท่งยืนยันหนักกว่านี้)"
-  },
-  {
-   "ts": "2026-11-30T02:44:58.614348+00:00",
-   "display": "เงิน (XAGUSD)",
-   "side": "BUY",
-   "level_kind": "SESSION_HIGH",
-   "price": 44.2599983215332,
-   "fail": "วอลลุ่มยังไม่หนักพอ (รอแท่งยืนยันหนักกว่านี้)"
-  },
-  {
    "ts": "2026-11-30T02:45:01.685044+00:00",
    "display": "Solana (SOL/USDT)",
    "side": "BUY",
@@ -1243,30 +1229,35 @@
    "level_kind": "SESSION_HIGH",
    "price": 3778.699951171875,
    "fail": "วอลลุ่มยังไม่หนักพอ (รอแท่งยืนยันหนักกว่านี้)"
+  },
+  {
+   "ts": "2026-12-05T01:04:42.205490+00:00",
+   "display": "ทองคำ (XAUUSD)",
+   "side": "BUY",
+   "level_kind": "ROUND",
+   "price": 3810,
+   "fail": "วอลลุ่มยังไม่หนักพอ (รอแท่งยืนยันหนักกว่านี้)"
+  },
+  {
+   "ts": "2026-12-05T01:04:42.702140+00:00",
+   "display": "ทองคำ (XAUUSD)",
+   "side": "BUY",
+   "level_kind": "SESSION_HIGH",
+   "price": 3814.0,
+   "fail": "วอลลุ่มยังไม่หนักพอ (รอแท่งยืนยันหนักกว่านี้)"
   }
  ],
- "active_cards": {
-  "BTCUSDT|SELL": {
-   "asset": "BTCUSDT",
-   "display": "BTC/USDT",
-   "side": "SELL",
-   "entry": 49794.0,
-   "sl": 50408.0,
-   "cancel_level": 50288.87,
-   "sent_ts": "2026-12-04T18:18:55.489211+00:00",
-   "expire_at": "2026-12-04T18:45:00+00:00"
-  }
- },
+ "active_cards": {},
  "daily_ledger": {
   "2026-12-05": {
    "seen": 2,
-   "watch": 2,
+   "watch": 4,
    "actionable": 1,
    "sent": 1,
    "missed": {},
    "missed_total": 0,
-   "paper_closed_r": 0.0,
-   "paper_closed_n": 0,
+   "paper_closed_r": 1.0,
+   "paper_closed_n": 1,
    "seen_keys": [
     "BTCUSDT|SELL|50000.00|202612041800",
     "BTCUSDT|SELL|50100.00|202612041800"
@@ -1274,24 +1265,24 @@
   }
  },
  "scan_ctx": {
-  "scanned_at": "2026-12-04T18:18:55.524651+00:00",
+  "scanned_at": "2026-12-05T01:04:41.703754+00:00",
   "regimes": {
    "BTCUSDT": {
     "display": "BTC/USDT",
     "regime_label": "ปกติ",
-    "price": 49633.7,
-    "change_24h": -3.35
+    "price": 43951.67,
+    "change_24h": -15.5
    },
    "XAUUSD": {
     "display": "ทองคำ (XAUUSD)",
     "regime_label": "ปกติ",
-    "price": 3785.199951171875,
-    "change_24h": 0.1
+    "price": 3820.10009765625,
+    "change_24h": 2.63
    }
   }
  },
- "last_ok_scan": "2026-12-04T18:18:57.093211+00:00",
+ "last_ok_scan": "2026-12-05T01:04:43.930780+00:00",
  "loss_stop_date": null,
- "brief_date": "2026-12-04",
+ "brief_date": "2026-12-05",
  "tg_offset": 367409308
 }
