@@ -151,9 +151,9 @@
  ],
  "levels_cache": {
   "BTCUSDT": [
-   "SESSION_HIGH 46,850",
-   "ROUND 47,000",
-   "FVG_BULL 46,143"
+   "FVG_BULL 46,448",
+   "EQH 46,994",
+   "FVG_BULL 46,201"
   ],
   "XAUUSD": [
    "EQL 3,782.0",
@@ -1289,40 +1289,25 @@
  ],
  "active_cards": {},
  "daily_ledger": {
-  "2026-12-06": {
-   "seen": 11,
-   "watch": 5,
-   "actionable": 1,
-   "sent": 1,
-   "missed": {
-    "หมดเวลา": 9
-   },
-   "missed_total": 9,
+  "2026-12-07": {
+   "seen": 0,
+   "watch": 0,
+   "actionable": 0,
+   "sent": 0,
+   "missed": {},
+   "missed_total": 0,
    "paper_closed_r": 0.0,
-   "paper_closed_n": 0,
-   "seen_keys": [
-    "BTCUSDT|BUY|43000.00|202612051715",
-    "BTCUSDT|BUY|44000.00|202612051715",
-    "BTCUSDT|BUY|45197.32|202612061215",
-    "BTCUSDT|BUY|45413.90|202612061215",
-    "BTCUSDT|BUY|45937.50|202612061230",
-    "BTCUSDT|BUY|46000.00|202612061230",
-    "BTCUSDT|BUY|46142.93|202612061230",
-    "BTCUSDT|BUY|46850.48|202612061230",
-    "BTCUSDT|SELL|46850.48|202612061245",
-    "BTCUSDT|BUY|47000.00|202612061230",
-    "BTCUSDT|SELL|47000.00|202612061245"
-   ]
+   "paper_closed_n": 0
   }
  },
  "scan_ctx": {
-  "scanned_at": "2026-12-06T13:33:49.251228+00:00",
+  "scanned_at": "2026-12-06T21:28:23.493427+00:00",
   "regimes": {
    "BTCUSDT": {
     "display": "BTC/USDT",
     "regime_label": "ปกติ",
-    "price": 46695.96,
-    "change_24h": 8.72
+    "price": 46635.54,
+    "change_24h": 8.71
    },
    "XAUUSD": {
     "display": "ทองคำ (XAUUSD)",
@@ -1332,7 +1317,7 @@
    }
   }
  },
- "last_ok_scan": "2026-12-06T13:33:49.251363+00:00",
+ "last_ok_scan": "2026-12-06T21:28:23.493608+00:00",
  "loss_stop_date": null,
  "brief_date": "2026-12-06",
  "tg_offset": 367409308
