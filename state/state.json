@@ -169,9 +169,9 @@
  ],
  "levels_cache": {
   "BTCUSDT": [
-   "PDH 48,288",
-   "FVG_BULL 48,265",
-   "SESSION_HIGH 48,745"
+   "ROUND 48,000",
+   "EQL 47,905",
+   "EQH 48,064"
   ],
   "XAUUSD": [
    "EQH 3,742.5",
@@ -1345,30 +1345,25 @@
  ],
  "active_cards": {},
  "daily_ledger": {
-  "2026-12-13": {
-   "seen": 1,
-   "watch": 4,
+  "2026-12-14": {
+   "seen": 0,
+   "watch": 0,
    "actionable": 0,
    "sent": 0,
-   "missed": {
-    "หมดเวลา": 1
-   },
-   "missed_total": 1,
+   "missed": {},
+   "missed_total": 0,
    "paper_closed_r": 0.0,
-   "paper_closed_n": 0,
-   "seen_keys": [
-    "BTCUSDT|BUY|48074.14|202612130445"
-   ]
+   "paper_closed_n": 0
   }
  },
  "scan_ctx": {
-  "scanned_at": "2026-12-13T05:56:07.398076+00:00",
+  "scanned_at": "2026-12-13T20:51:12.602141+00:00",
   "regimes": {
    "BTCUSDT": {
     "display": "BTC/USDT",
     "regime_label": "ปกติ",
-    "price": 48491.12,
-    "change_24h": 1.91
+    "price": 47973.85,
+    "change_24h": -0.07
    },
    "XAUUSD": {
     "display": "ทองคำ (XAUUSD)",
@@ -1378,7 +1373,7 @@
    }
   }
  },
- "last_ok_scan": "2026-12-13T05:56:09.791953+00:00",
+ "last_ok_scan": "2026-12-13T20:51:44.015961+00:00",
  "loss_stop_date": null,
  "brief_date": "2026-12-13",
  "tg_offset": 367409308
