@@ -314,9 +314,9 @@
  ],
  "levels_cache": {
   "BTCUSDT": [
-   "EQH 48,493",
-   "SESSION_HIGH 48,560",
-   "EQL 48,211"
+   "SESSION_HIGH 49,419",
+   "FVG_BEAR 49,610",
+   "ROUND 49,000"
   ],
   "XAUUSD": [
    "EQL 3,644.2",
@@ -1569,23 +1569,23 @@
   }
  },
  "scan_ctx": {
-  "scanned_at": "2026-12-24T20:46:23.148051+00:00",
+  "scanned_at": "2026-12-25T00:53:01.387551+00:00",
   "regimes": {
    "BTCUSDT": {
     "display": "BTC/USDT",
     "regime_label": "ปกติ",
-    "price": 48391.97,
-    "change_24h": 3.03
+    "price": 49417.95,
+    "change_24h": 4.89
    },
    "XAUUSD": {
     "display": "ทองคำ (XAUUSD)",
     "regime_label": "ปกติ",
     "price": 3644.800048828125,
-    "change_24h": 0.09
+    "change_24h": 0.23
    }
   }
  },
- "last_ok_scan": "2026-12-24T20:46:24.653146+00:00",
+ "last_ok_scan": "2026-12-25T00:53:01.387774+00:00",
  "loss_stop_date": null,
  "brief_date": "2026-12-24",
  "tg_offset": 367409309
