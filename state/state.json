@@ -377,17 +377,17 @@
    "tp3": 45433.0,
    "level_kind": "EQL",
    "grade": "A",
-   "cur_sl": 47956.0,
-   "realized_r": 0.0,
+   "cur_sl": 47521.0,
+   "realized_r": 0.3,
    "outcome": "OPEN",
    "closed_ts": null
   }
  ],
  "levels_cache": {
   "BTCUSDT": [
-   "FVG_BULL 47,075",
    "ROUND 47,000",
-   "FVG_BULL 46,823"
+   "PDL 47,022",
+   "EQH 47,051"
   ],
   "XAUUSD": [
    "ROUND 3,590.0",
@@ -493,8 +493,8 @@
     "tp1": 47000,
     "tp2": 46000,
     "tp3": 45433.0,
-    "cur_sl": 47956.0,
-    "realized_r": 0.0,
+    "cur_sl": 47521.0,
+    "realized_r": 0.3,
     "outcome": "OPEN",
     "risk_usd": 96.88,
     "grade": "A",
@@ -1783,13 +1783,13 @@
   }
  },
  "scan_ctx": {
-  "scanned_at": "2027-01-02T03:00:11.544128+00:00",
+  "scanned_at": "2027-01-02T10:06:58.175659+00:00",
   "regimes": {
    "BTCUSDT": {
     "display": "BTC/USDT",
     "regime_label": "ปกติ",
-    "price": 47231.25,
-    "change_24h": -3.89
+    "price": 46960.13,
+    "change_24h": -5.07
    },
    "XAUUSD": {
     "display": "ทองคำ (XAUUSD)",
@@ -1799,7 +1799,7 @@
    }
   }
  },
- "last_ok_scan": "2027-01-02T03:00:12.432387+00:00",
+ "last_ok_scan": "2027-01-02T10:06:58.175841+00:00",
  "loss_stop_date": null,
  "brief_date": "2027-01-02",
  "tg_offset": 367409309
